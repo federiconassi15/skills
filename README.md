@@ -1,4 +1,5 @@
-# skills
+# Creative Skills
+
 My personal skills on ChatGPT codex and how to use them. To be ideally used with GPT 6.3 Astra on Max reasoning for best outputs.
 
 ## Install
@@ -15,3 +16,15 @@ Windows: use `py -3 install.py`. Installs 38 skills to `~/.agents/skills`, with 
 ## Collection
 
 31 specialist skills, six composites (Atelier, Sentient, Montage, Forge, Sprite, Craft), and Switchboard. Kinetic is the local name for D3 Motion Pro. See [skills](skills/) and [Codex prompt](INSTALL-CODEX.md).
+
+## Start here
+
+**[Copy the installation prompt for Codex](INSTALL-CODEX.md)** · **[Full usage guide and skill catalog](USAGE.md)**
+
+Use the installation prompt if you want Codex to install and verify everything for you. After installation, try:
+
+```text
+$switchboard /route --plan Build a cinematic personal identity film
+```
+
+For actual production, replace `--plan` with `--run`. The `/route` syntax is a skill convention, not a built-in slash command. See the usage guide for individual skills, all routing modes, examples, updates and troubleshooting.
