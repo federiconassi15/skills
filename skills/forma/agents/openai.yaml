@@ -1,0 +1,5 @@
+interface:
+  display_name: Forma
+  short_description: Design-to-code workflow
+policy:
+  allow_implicit_invocation: true

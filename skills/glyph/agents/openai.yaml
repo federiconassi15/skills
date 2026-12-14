@@ -1,0 +1,6 @@
+interface:
+  display_name: Glyph
+  short_description: Vector animation playback
+  default_prompt: Use Glyph for my project.
+policy:
+  allow_implicit_invocation: true

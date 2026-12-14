@@ -1,0 +1,6 @@
+interface:
+  display_name: Switchboard
+  short_description: Intelligent skill routing
+  default_prompt: /route Describe your project.
+policy:
+  allow_implicit_invocation: true

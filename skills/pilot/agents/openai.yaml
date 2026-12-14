@@ -1,0 +1,5 @@
+interface:
+  display_name: Pilot
+  short_description: Agentic software engineering
+policy:
+  allow_implicit_invocation: true

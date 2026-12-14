@@ -1,0 +1,5 @@
+interface:
+  display_name: Tempo
+  short_description: Advanced web animation
+policy:
+  allow_implicit_invocation: true

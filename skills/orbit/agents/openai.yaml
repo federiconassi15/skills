@@ -1,0 +1,5 @@
+interface:
+  display_name: Orbit
+  short_description: Interactive 3D graphics
+policy:
+  allow_implicit_invocation: true

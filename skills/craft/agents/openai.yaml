@@ -1,0 +1,6 @@
+interface:
+  display_name: Craft
+  short_description: ChatGPT apps and plugins
+  default_prompt: Build and package a private ChatGPT plugin with useful tools.
+policy:
+  allow_implicit_invocation: true

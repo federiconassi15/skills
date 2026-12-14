@@ -1,0 +1,5 @@
+interface:
+  display_name: Bridge
+  short_description: ChatGPT app engineering
+policy:
+  allow_implicit_invocation: true

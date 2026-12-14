@@ -1,0 +1,5 @@
+interface:
+  display_name: Vox
+  short_description: Narration and TTS
+policy:
+  allow_implicit_invocation: true

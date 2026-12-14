@@ -1,0 +1,6 @@
+interface:
+  display_name: Prism
+  short_description: GPU-powered 3D HTML
+  default_prompt: Use Prism for my project.
+policy:
+  allow_implicit_invocation: true

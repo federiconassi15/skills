@@ -1,0 +1,6 @@
+interface:
+  display_name: Pulse
+  short_description: Smooth live numeric values
+  default_prompt: Use Pulse for my project.
+policy:
+  allow_implicit_invocation: true

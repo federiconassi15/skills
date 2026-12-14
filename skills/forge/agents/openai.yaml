@@ -1,0 +1,6 @@
+interface:
+  display_name: Forge
+  short_description: Games and interactive worlds
+  default_prompt: Build a playable game prototype with polished controls and graphics.
+policy:
+  allow_implicit_invocation: true

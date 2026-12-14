@@ -1,0 +1,6 @@
+interface:
+  display_name: Atelier
+  short_description: Premium websites and UI
+  default_prompt: Build a premium responsive website with purposeful motion.
+policy:
+  allow_implicit_invocation: true

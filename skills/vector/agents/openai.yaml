@@ -1,0 +1,6 @@
+interface:
+  display_name: Vector
+  short_description: Procedural 2D graphics
+  default_prompt: Use Vector for my project.
+policy:
+  allow_implicit_invocation: true

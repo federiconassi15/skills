@@ -1,0 +1,5 @@
+interface:
+  display_name: Resonance
+  short_description: Interactive voice applications
+policy:
+  allow_implicit_invocation: true

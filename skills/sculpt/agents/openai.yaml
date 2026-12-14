@@ -1,0 +1,5 @@
+interface:
+  display_name: Sculpt
+  short_description: Generative 3D assets
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,279 @@
+{
+  "snapshot": "Initial verified account inventory; refresh on invocation when permitted.",
+  "composites": [
+    {
+      "name": "Atelier",
+      "purpose": "Responsive websites, polished frontend and dashboards",
+      "specialists": [
+        "Kinetic",
+        "Forma",
+        "Flux",
+        "Tempo",
+        "Loom",
+        "Choreo",
+        "Glyph",
+        "Pulse",
+        "Prism",
+        "Orbit",
+        "Glide",
+        "Sketch",
+        "Vector",
+        "Iris"
+      ]
+    },
+    {
+      "name": "Sentient",
+      "purpose": "AI assistants, agent control planes and tool-driven voice automation",
+      "specialists": [
+        "Nexus",
+        "Pilot",
+        "Vox",
+        "Echo",
+        "Kinetic",
+        "Pulse",
+        "Bridge",
+        "Forma",
+        "Resonance",
+        "Flux",
+        "Foundry"
+      ]
+    },
+    {
+      "name": "Montage",
+      "purpose": "Videos, trailers, educational motion graphics, captions and narration",
+      "specialists": [
+        "Cinema",
+        "Frame",
+        "Hyper",
+        "Vox",
+        "Resonance",
+        "Echo",
+        "Iris",
+        "Loom",
+        "Storyboard",
+        "Axiom",
+        "Loop",
+        "Glyph",
+        "Choreo",
+        "Tempo"
+      ]
+    },
+    {
+      "name": "Forge",
+      "purpose": "Playable games, interactive worlds, assets, HUDs and editors",
+      "specialists": [
+        "Arcade",
+        "Orbit",
+        "Sculpt",
+        "Prism",
+        "Sketch",
+        "Vector",
+        "Tween",
+        "Glide",
+        "Choreo",
+        "Iris",
+        "Pulse",
+        "Kinetic",
+        "Flux",
+        "Forma",
+        "Loop"
+      ]
+    },
+    {
+      "name": "Sprite",
+      "purpose": "Desktop companions, expressive mascots, animated characters and voice",
+      "specialists": [
+        "Hatch",
+        "Iris",
+        "Resonance",
+        "Kinetic",
+        "Flux",
+        "Glyph",
+        "Loop",
+        "Vox",
+        "Echo",
+        "Tween",
+        "Choreo",
+        "Pulse",
+        "Pilot",
+        "Orbit"
+      ]
+    },
+    {
+      "name": "Craft",
+      "purpose": "ChatGPT plugins, MCP apps, skills and developer tools",
+      "specialists": [
+        "Foundry",
+        "Bridge",
+        "Pilot",
+        "Nexus",
+        "Forma",
+        "Kinetic",
+        "Sketch",
+        "Flux",
+        "Pulse",
+        "Iris",
+        "Tempo",
+        "Echo",
+        "Vox"
+      ]
+    }
+  ],
+  "specialists": [
+    {
+      "name": "Kinetic",
+      "purpose": "Spring physics, design tokens, deterministic UI motion",
+      "internal_name": "kinetic"
+    },
+    {
+      "name": "Nexus",
+      "purpose": "Agent interfaces, execution traces, approvals",
+      "internal_name": "nexus"
+    },
+    {
+      "name": "Flux",
+      "purpose": "React/JS layout, gestures and springs",
+      "internal_name": "flux"
+    },
+    {
+      "name": "Choreo",
+      "purpose": "DOM and SVG animation timelines",
+      "internal_name": "choreo"
+    },
+    {
+      "name": "Frame",
+      "purpose": "Frame-accurate React videos",
+      "internal_name": "frame"
+    },
+    {
+      "name": "Glyph",
+      "purpose": "Lottie playback",
+      "internal_name": "glyph"
+    },
+    {
+      "name": "Axiom",
+      "purpose": "Manim mathematical animations",
+      "internal_name": "axiom"
+    },
+    {
+      "name": "Storyboard",
+      "purpose": "Motion Canvas animated explainers",
+      "internal_name": "storyboard"
+    },
+    {
+      "name": "Sketch",
+      "purpose": "Interactive Konva editors",
+      "internal_name": "sketch"
+    },
+    {
+      "name": "Vector",
+      "purpose": "Two.js procedural graphics",
+      "internal_name": "vector"
+    },
+    {
+      "name": "Loop",
+      "purpose": "GIF encoding",
+      "internal_name": "loop"
+    },
+    {
+      "name": "Glide",
+      "purpose": "Shifty numeric interpolation",
+      "internal_name": "glide"
+    },
+    {
+      "name": "Prism",
+      "purpose": "Lume declarative 3D web",
+      "internal_name": "prism"
+    },
+    {
+      "name": "Tween",
+      "purpose": "CreateJS object tweens",
+      "internal_name": "tween"
+    },
+    {
+      "name": "Pulse",
+      "purpose": "Live numeric smoothing",
+      "internal_name": "pulse"
+    },
+    {
+      "name": "Pilot",
+      "purpose": "Software implementation and testing",
+      "internal_name": "pilot"
+    },
+    {
+      "name": "Foundry",
+      "purpose": "Plugin and skill packaging",
+      "internal_name": "foundry"
+    },
+    {
+      "name": "Iris",
+      "purpose": "Image asset generation",
+      "internal_name": "iris"
+    },
+    {
+      "name": "Hatch",
+      "purpose": "Companion sprites and atlases",
+      "internal_name": "hatch"
+    },
+    {
+      "name": "Hyper",
+      "purpose": "HTML-driven video",
+      "internal_name": "hyper"
+    },
+    {
+      "name": "Cinema",
+      "purpose": "AI video app workflows",
+      "internal_name": "cinema"
+    },
+    {
+      "name": "Arcade",
+      "purpose": "Game prototypes and playtests",
+      "internal_name": "arcade"
+    },
+    {
+      "name": "Sculpt",
+      "purpose": "Text/image-conditioned 3D asset pipeline",
+      "internal_name": "sculpt"
+    },
+    {
+      "name": "Orbit",
+      "purpose": "Three.js scenes and shaders",
+      "internal_name": "orbit"
+    },
+    {
+      "name": "Forma",
+      "purpose": "Figma design systems and handoffs",
+      "internal_name": "forma"
+    },
+    {
+      "name": "Loom",
+      "purpose": "Motion design principles",
+      "internal_name": "loom"
+    },
+    {
+      "name": "Tempo",
+      "purpose": "GSAP scroll and timeline motion",
+      "internal_name": "tempo"
+    },
+    {
+      "name": "Vox",
+      "purpose": "Speech synthesis and narration",
+      "internal_name": "vox"
+    },
+    {
+      "name": "Resonance",
+      "purpose": "Voice/audio apps",
+      "internal_name": "resonance"
+    },
+    {
+      "name": "Echo",
+      "purpose": "Transcription and subtitles",
+      "internal_name": "echo"
+    },
+    {
+      "name": "Bridge",
+      "purpose": "Apps SDK and MCP development",
+      "internal_name": "bridge"
+    }
+  ]
+}

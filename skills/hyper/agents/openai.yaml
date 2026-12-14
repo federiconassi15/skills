@@ -1,0 +1,5 @@
+interface:
+  display_name: Hyper
+  short_description: HTML motion video
+policy:
+  allow_implicit_invocation: true

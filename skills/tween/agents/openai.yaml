@@ -1,0 +1,6 @@
+interface:
+  display_name: Tween
+  short_description: Object tween sequences
+  default_prompt: Use Tween for my project.
+policy:
+  allow_implicit_invocation: true

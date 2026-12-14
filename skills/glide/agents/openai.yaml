@@ -1,0 +1,6 @@
+interface:
+  display_name: Glide
+  short_description: Custom value interpolation
+  default_prompt: Use Glide for my project.
+policy:
+  allow_implicit_invocation: true

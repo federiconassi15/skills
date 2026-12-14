@@ -1,0 +1,6 @@
+interface:
+  display_name: Nexus
+  short_description: Agent interface design
+  default_prompt: Use Nexus for my project.
+policy:
+  allow_implicit_invocation: true

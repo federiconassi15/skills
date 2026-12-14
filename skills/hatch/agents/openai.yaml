@@ -1,0 +1,5 @@
+interface:
+  display_name: Hatch
+  short_description: Animated desktop pets
+policy:
+  allow_implicit_invocation: true

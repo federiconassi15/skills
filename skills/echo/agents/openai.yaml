@@ -1,0 +1,5 @@
+interface:
+  display_name: Echo
+  short_description: Speech recognition
+policy:
+  allow_implicit_invocation: true

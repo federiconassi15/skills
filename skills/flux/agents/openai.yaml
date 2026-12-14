@@ -1,0 +1,6 @@
+interface:
+  display_name: Flux
+  short_description: Spring UI animation
+  default_prompt: Use Flux for my project.
+policy:
+  allow_implicit_invocation: true

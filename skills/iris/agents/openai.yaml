@@ -1,0 +1,5 @@
+interface:
+  display_name: Iris
+  short_description: Image asset direction
+policy:
+  allow_implicit_invocation: true

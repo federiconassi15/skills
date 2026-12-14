@@ -1,0 +1,5 @@
+interface:
+  display_name: Loom
+  short_description: Motion design principles
+policy:
+  allow_implicit_invocation: true

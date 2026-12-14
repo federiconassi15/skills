@@ -1,0 +1,5 @@
+interface:
+  display_name: Foundry
+  short_description: Plugin engineering
+policy:
+  allow_implicit_invocation: true

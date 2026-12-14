@@ -1,0 +1,6 @@
+interface:
+  display_name: Storyboard
+  short_description: Code-driven explainers
+  default_prompt: Use Storyboard for my project.
+policy:
+  allow_implicit_invocation: true

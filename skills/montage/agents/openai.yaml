@@ -1,0 +1,6 @@
+interface:
+  display_name: Montage
+  short_description: Cinematic video and motion
+  default_prompt: Create a cinematic trailer with synchronized captions and motion.
+policy:
+  allow_implicit_invocation: true

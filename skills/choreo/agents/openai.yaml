@@ -1,0 +1,6 @@
+interface:
+  display_name: Choreo
+  short_description: Animation choreography
+  default_prompt: Use Choreo for my project.
+policy:
+  allow_implicit_invocation: true

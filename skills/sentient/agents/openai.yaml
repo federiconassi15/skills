@@ -1,0 +1,6 @@
+interface:
+  display_name: Sentient
+  short_description: AI assistants and agents
+  default_prompt: Build a reliable AI assistant with a live agent dashboard.
+policy:
+  allow_implicit_invocation: true

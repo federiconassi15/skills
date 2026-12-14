@@ -1,0 +1,5 @@
+interface:
+  display_name: Kinetic
+  short_description: Physics-driven UI and motion
+policy:
+  allow_implicit_invocation: true

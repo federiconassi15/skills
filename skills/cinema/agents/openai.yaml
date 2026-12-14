@@ -1,0 +1,5 @@
+interface:
+  display_name: Cinema
+  short_description: AI video app workflows
+policy:
+  allow_implicit_invocation: true
