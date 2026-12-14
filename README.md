@@ -28,3 +28,9 @@ $switchboard /route --plan Build a cinematic personal identity film
 ```
 
 For actual production, replace `--plan` with `--run`. The `/route` syntax is a skill convention, not a built-in slash command. See the usage guide for individual skills, all routing modes, examples, updates and troubleshooting.
+
+## ChatGPT Work and public directory
+
+**[ChatGPT Work guide and public submission instructions](CHATGPT-WORK.md)**
+
+The 38 skills are available as source on GitHub and as private ChatGPT plugins for their owner. Public ChatGPT directory publication is **pending**, not yet approved or published. A [draft package builder](build-chatgpt-plugins.py) creates separate skill-only plugin ZIPs for the public review process. See the Work guide for usage examples, publisher verification, icon requirements and submission steps. Once approved and published, verified public installation links can be added here.
