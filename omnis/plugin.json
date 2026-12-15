@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "federiconassi15@gmail.com",
+    "name": "Federico Nassi"
+  },
+  "description": "One modular workflow for creative coding, engineering demos, motion, cinematic production, 3D, games and quality review. Includes an indexed research catalog, not installed third-party engines.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Creativity",
+        "defaultPrompt": "Use Omnis to create and validate a premium creative technical project.",
+        "developerName": "Federico Nassi",
+        "displayName": "Omnis",
+        "longDescription": "One workflow with 11 creative modules, 10 routes, 30 legacy adaptations and a research index of 678 candidate resources, including a 200-item shortlist. Uses available tools with honest verification and on-demand dependency checks.",
+        "shortDescription": "Creative capability router"
+      }
+    }
+  },
+  "name": "omnis",
+  "repository": "https://github.com/federiconassi15/skills",
+  "version": "0.1.0"
+}

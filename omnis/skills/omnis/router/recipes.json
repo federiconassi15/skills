@@ -1,0 +1,235 @@
+[
+  {
+    "name": "precision",
+    "title": "Interactive engineering exhibition",
+    "primary": "engineering",
+    "modules": [
+      "engineering",
+      "rendering",
+      "frontend",
+      "motion",
+      "physics",
+      "audio",
+      "cinematics"
+    ],
+    "keywords": [
+      "engine test bench",
+      "formula one engine",
+      "formula 1 engine",
+      "automotive engine",
+      "car engine",
+      "ra168e",
+      "mp4/4",
+      "engine extraction",
+      "exploded engine",
+      "mechanical engine",
+      "automotive experience",
+      "mechanical assembly"
+    ],
+    "acceptance": "Structured assembly, real simulation, linked controls, functional website and optional truthful film; unit and browser tests."
+  },
+  {
+    "name": "atelier",
+    "title": "Premium interactive website",
+    "primary": "frontend",
+    "modules": [
+      "frontend",
+      "motion"
+    ],
+    "keywords": [
+      "landing page",
+      "website",
+      "dashboard",
+      "web ui",
+      "web design",
+      "portfolio",
+      "product website",
+      "web app",
+      "interactive site",
+      "frontend",
+      "front end",
+      "product configurator"
+    ],
+    "acceptance": "Real functional responsive page, screenshots, control tests and accessibility."
+  },
+  {
+    "name": "montage",
+    "title": "Cinematic film and product launch",
+    "primary": "cinematics",
+    "modules": [
+      "cinematics",
+      "motion",
+      "audio"
+    ],
+    "keywords": [
+      "cinematic",
+      "film",
+      "1080p60",
+      "trailer",
+      "product launch video",
+      "video production",
+      "mp4",
+      "video",
+      "motion graphics",
+      "product film"
+    ],
+    "acceptance": "Playable rendered media at requested specs, evidence frames, editable source and audio checks."
+  },
+  {
+    "name": "cosmos",
+    "title": "Scientific and physics visualization",
+    "primary": "physics",
+    "modules": [
+      "physics",
+      "rendering"
+    ],
+    "keywords": [
+      "black hole",
+      "black-hole",
+      "relativity",
+      "universe",
+      "orbital",
+      "planetary",
+      "gravity",
+      "fluid",
+      "physics",
+      "simulation",
+      "scientific",
+      "artificial life",
+      "math explainer",
+      "mathematical"
+    ],
+    "acceptance": "Defined model, tests/invariants and coherent visualization; exact versus approximate documented."
+  },
+  {
+    "name": "forge",
+    "title": "Playable game",
+    "primary": "games",
+    "modules": [
+      "games",
+      "rendering",
+      "physics",
+      "audio"
+    ],
+    "keywords": [
+      "game",
+      "playable",
+      "roguelike",
+      "platformer",
+      "procedural world",
+      "roblox",
+      "godot",
+      "phaser",
+      "unity",
+      "unreal engine"
+    ],
+    "acceptance": "A playable vertical slice, controls, win/loss, real playtest and source."
+  },
+  {
+    "name": "sprite",
+    "title": "Animated AI companion",
+    "primary": "agent-interfaces",
+    "modules": [
+      "agent-interfaces",
+      "motion",
+      "audio",
+      "rendering"
+    ],
+    "keywords": [
+      "desktop companion",
+      "virtual companion",
+      "desktop pet",
+      "animated companion",
+      "avatar",
+      "virtual character",
+      "mascot",
+      "vtuber"
+    ],
+    "acceptance": "Consistent character, real states and animation loops; no false voice/memory claims."
+  },
+  {
+    "name": "sentient",
+    "title": "AI agent workspace",
+    "primary": "agent-interfaces",
+    "modules": [
+      "agent-interfaces",
+      "frontend",
+      "motion"
+    ],
+    "keywords": [
+      "ai agent",
+      "agent dashboard",
+      "agent interface",
+      "multi-agent",
+      "voice assistant",
+      "ai assistant",
+      "agent trace",
+      "browser os",
+      "operating system interface",
+      "generative ui",
+      "virtual desktop",
+      "agent workspace"
+    ],
+    "acceptance": "Actual event schema, visible state/permissions/errors, working interface and tests."
+  },
+  {
+    "name": "canvas",
+    "title": "Procedural illustration",
+    "primary": "procedural-art",
+    "modules": [
+      "procedural-art",
+      "motion"
+    ],
+    "keywords": [
+      "procedural art",
+      "generative art",
+      "draw",
+      "illustration",
+      "stroke",
+      "svg art",
+      "algorithmic art",
+      "creative coding",
+      "painting"
+    ],
+    "acceptance": "Original source-built artwork, operation log where requested, rendered image, provenance."
+  },
+  {
+    "name": "soundstage",
+    "title": "Interactive audio and sound design",
+    "primary": "audio",
+    "modules": [
+      "audio"
+    ],
+    "keywords": [
+      "sound design",
+      "sound synthesis",
+      "audio-reactive",
+      "audio synthesis",
+      "engine sound",
+      "music visualization",
+      "audio processing",
+      "soundscape",
+      "narration"
+    ],
+    "acceptance": "Playable audio, rights/provenance, sync and measured levels."
+  },
+  {
+    "name": "audit",
+    "title": "Review existing artifact",
+    "primary": "quality",
+    "modules": [
+      "quality"
+    ],
+    "keywords": [
+      "audit",
+      "quality check",
+      "quality assurance",
+      "visual regression",
+      "review existing",
+      "critique",
+      "debug visual",
+      "inspect render"
+    ],
+    "acceptance": "Observed evidence, severity, fixes and recheck."
+  }
+]

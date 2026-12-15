@@ -34,3 +34,18 @@ For actual production, replace `--plan` with `--run`. The `/route` syntax is a s
 **[ChatGPT Work guide and public submission instructions](CHATGPT-WORK.md)**
 
 The 38 skills are available as source on GitHub and as private ChatGPT plugins for their owner. Public ChatGPT directory publication is **pending**, not yet approved or published. A [draft package builder](build-chatgpt-plugins.py) creates separate skill-only plugin ZIPs for the public review process. See the Work guide for usage examples, publisher verification, icon requirements and submission steps. Once approved and published, verified public installation links can be added here.
+
+## Omnis (0.1.0) — unified creative master skill
+
+**[Omnis source and installation instructions](omnis/skills/omnis/README.md)** · **[Platform adapters](omnis/skills/omnis/adapters/README.md)** · **[Research provenance](omnis/skills/omnis/catalog/README.md)**
+
+Omnis contains 11 original specialist modules, 66 production workflows, 10 route recipes, 30 recovered first-party adaptations, a 200-item curated shortlist and a complete 678-entry reference index from the December 15 Project Five research report. The external resources are indexed references, not bundled or runtime-verified integrations. One master skill supports Claude Code, Codex, ChatGPT Work and a configurable Grok knowledge adapter. The original 38-skill installer and collection remain unchanged. Kinetic is excluded from the new package. Private plugin availability is separate from public directory approval.
+
+```sh
+cd omnis/skills/omnis
+python3 scripts/validate.py
+python3 scripts/install.py --host codex --dry-run
+python3 scripts/install.py --host codex
+```
+
+Use `--host claude-code` for Claude Code. See the adapters for Grok and ChatGPT Work. Route validation and isolated installer tests passed; the creative benchmark projects and external runtimes have not been tested.

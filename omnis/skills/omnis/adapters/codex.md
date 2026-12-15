@@ -1,0 +1,3 @@
+# Codex CLI and Desktop
+
+From this skill folder: `python3 scripts/validate.py`; `python3 scripts/install.py --host codex --dry-run`; then `python3 scripts/install.py --host codex`. Default `~/.agents/skills/omnis` (override with `--target` if needed). Start a new session; use `$omnis` or explicit natural-language invocation. Example: `$omnis /omnis --run Build an interactive product demo`. Preserve the original 38 skills. If a conflict exists, back up only Omnis with `--replace` after reviewing. The CLI script suggests routes; it does not execute the project. Verify actual Desktop discovery separately.
