@@ -1,4 +1,8 @@
-# Using the 38 creative skills
+# Using the 39 creative skills
+
+## Omnis
+
+Use `$omnis /omnis --plan Create a cinematic short film` to plan a project across 11 modules. Use `--run` to execute. See the [Omnis guide](skills/omnis/README.md).
 
 ## Quick start
 

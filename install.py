@@ -9,7 +9,7 @@ p.add_argument("--dry-run",action="store_true")
 a=p.parse_args()
 source=Path(__file__).resolve().parent/"skills"
 folders=sorted(x for x in source.iterdir() if x.is_dir())
-if len(folders)!=38: raise SystemExit(f"Expected 38 skills, found {len(folders)}")
+if len(folders)!=39: raise SystemExit(f"Expected 39 skills, found {len(folders)}")
 for x in folders:
     f=x/"SKILL.md"
     if not f.is_file() or not re.search(r"^name:\s*"+re.escape(x.name)+r"\s*$",f.read_text(encoding="utf-8"),re.M):

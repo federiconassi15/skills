@@ -1,0 +1,67 @@
+[
+  {
+    "prompt": "Formula One engine test bench website and cinematic MP4",
+    "expected_route": "precision",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "cinematic 1080p60 product launch film",
+    "expected_route": "montage",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "realistic black hole simulation",
+    "expected_route": "cosmos",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "premium animated landing page",
+    "expected_route": "atelier",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "playable procedural 3D game",
+    "expected_route": "forge",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "interactive mechanical engine with sound",
+    "expected_route": "precision",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "animated desktop companion",
+    "expected_route": "sprite",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "mathematical explainer about orbital mechanics",
+    "expected_route": "cosmos",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "browser OS interface",
+    "expected_route": "sentient",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "AI agent dashboard",
+    "expected_route": "sentient",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "procedural art stroke illustration",
+    "expected_route": "canvas",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "sound synthesis for mechanical audio",
+    "expected_route": "soundstage",
+    "scope": "routing-only; no artifact benchmark performed"
+  },
+  {
+    "prompt": "audit existing visual render",
+    "expected_route": "audit",
+    "scope": "routing-only; no artifact benchmark performed"
+  }
+]

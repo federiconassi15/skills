@@ -7,7 +7,7 @@ Install my entire custom AI skill collection from https://github.com/federiconas
 
 Clone the repository into a fresh directory. Inspect README.md, INSTALL-CODEX.md, install.py and the skill directories before running any code.
 
-Install all 38 skills at user level so they are available across Codex projects, including CLI and Desktop where supported.
+Install all 39 skills at user level so they are available across Codex projects, including CLI and Desktop where supported.
 
 Requirements:
 - Install all 31 specialists, six composites (Atelier, Sentient, Montage, Forge, Sprite, Craft), and Switchboard.
@@ -15,7 +15,7 @@ Requirements:
 - Detect the current Codex user-level skills path (normally ~/.agents/skills). Use --target if the installed version requires another documented path.
 - Run the included installer with --dry-run before actual installation.
 - Back up conflicts; leave unrelated skills and authentication settings untouched. Do not use sudo.
-- Verify all 38 top-level SKILL.md files and matching names, supporting files, and local routing catalog.
+- Verify all 39 top-level SKILL.md files and matching names, supporting files, and local routing catalog.
 - Ensure explicit skill invocation and automatic selection work wherever supported.
 - Test Switchboard with a routing-only cinematic video request; expect Montage as the best route.
 - Verify that Switchboard can discover new local skills and generate new composite workflows when needed, without creating an unnecessary test skill.

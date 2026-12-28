@@ -1,0 +1,6 @@
+interface:
+  display_name: Omnis
+  short_description: Creative capability router
+  default_prompt: "Use Omnis to build and validate this creative technical project."
+policy:
+  allow_implicit_invocation: true

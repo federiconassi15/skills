@@ -1,0 +1,3 @@
+# ChatGPT and ChatGPT Work
+
+The root Agent Plugins ZIP contains one skill, no new MCP server or external service. Open the saved private Omnis plugin and install/enable where supported. Select Omnis in a Work task if available, or explicitly invoke its name. `/omnis --run <project>` is a skill text convention. Read selected module/reference files; use available tools and no false claims. If skill selection is unavailable, attach the standalone skill or ZIP and ask Work to read SKILL.md and relevant files. Public directory release is a separate verified publisher, submission, review and publication process. No public approval or listing is implied by private creation.

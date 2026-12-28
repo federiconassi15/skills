@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build separate draft Agent Plugins ZIPs from the existing 38 local skills.
+"""Build separate draft Agent Plugins ZIPs from the existing 39 local skills.
 
 Not a publisher. The output requires review, developer verification and
 any missing listing assets before public submission.
@@ -17,8 +17,9 @@ a=p.parse_args()
 publisher=a.publisher.strip()
 if not 1<=len(publisher)<=80: p.error("Publisher must be 1–80 characters")
 skills=sorted(x for x in (ROOT/"skills").iterdir() if x.is_dir())
-if len(skills)!=38: raise SystemExit(f"Expected 38 skills, found {len(skills)}")
+if len(skills)!=39: raise SystemExit(f"Expected 39 skills, found {len(skills)}")
 catalog={
+"omnis":("Creative project workflows","Creativity","Plan a cinematic short film with Omnis."),
 "switchboard":("Intelligent skill routing","Productivity","Recommend a workflow for a cinematic personal film."),
 "atelier":("Premium web interfaces","Creativity","Build a polished responsive dashboard."),
 "sentient":("AI agent workflows","Developer Tools","Design an assistant with visible tool approvals."),

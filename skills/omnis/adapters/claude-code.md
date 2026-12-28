@@ -1,0 +1,3 @@
+# Claude Code
+
+From this skill folder: `python3 scripts/validate.py`; `python3 scripts/install.py --host claude-code --dry-run`; then `python3 scripts/install.py --host claude-code`. Default `~/.claude/skills/omnis`; verify the installed Claude Code version recognizes the directory, or pass `--target` with its documented skills root. Existing Omnis requires reviewed `--replace`; unrelated skills remain untouched. Start a new session, explicitly request Omnis or select its documented invocation. Test `/omnis --plan Create a cinematic trailer` (text convention) and inspect actual loaded references. Do not claim other integrations work until tested.

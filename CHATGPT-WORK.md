@@ -1,6 +1,6 @@
 # ChatGPT Work and public plugin distribution
 
-**Status: public directory publication pending.** The 38 original ChatGPT plugins are private account plugins. The public GitHub source and Codex installer are available now; they do not themselves make the plugins public in ChatGPT.
+**Status: public directory publication pending.** The 39 original ChatGPT plugins are private account plugins. The public GitHub source and Codex installer are available now; they do not themselves make the plugins public in ChatGPT.
 
 ## Use in ChatGPT Work
 
@@ -17,7 +17,7 @@ The slash syntax is a textual convention interpreted by Switchboard. `--run` req
 
 OpenAI's shared ChatGPT/Codex directory supports skills-only plugins. These packages do not need an MCP server, an MCP demo or MCP review cases. They still require the applicable metadata, skill scans, verified publisher identity, rights to redistribute the materials, and policy review.
 
-The repository includes a draft ZIP generator for all 38 separate plugins:
+The repository includes a draft ZIP generator for all 39 separate plugins:
 
 ```bash
 python3 build-chatgpt-plugins.py --publisher "YOUR VERIFIED PUBLISHER NAME"
