@@ -2,6 +2,10 @@
 
 Omnis helps creative and engineering agents choose a workflow, produce an artifact and check the result. It includes 11 modules, 10 routes and a quality rubric. **Grok bots only need [skills/omnis](skills/omnis/).** The root installer installs the full Codex collection.
 
+## Claude Code
+
+[Install Omnis for Claude Code](skills/omnis/adapters/claude-code.md) using the copyable prompt or terminal instructions. This installs just `/omnis`. Try `/omnis --list` and then `/omnis --plan Build a dashboard for AI agents`.
+
 ## Emilia and Linus · start here
 
 When your owner sends this README for setup, follow the path your host supports. Keep your existing identity, responsibilities and team coordination. Use the owner's current assignment if supplied. Otherwise run the small practice task below.

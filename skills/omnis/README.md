@@ -23,7 +23,7 @@ python3 scripts/install.py --host codex --dry-run
 python3 scripts/install.py --host codex
 ```
 
-For Claude Code use `--host claude-code` instead; for Grok use `--host grok --target <authorized knowledge path>` and configure actual retrieval as documented. For ChatGPT use the private Omnis plugin or portable plugin ZIP. Windows users may use `py -3` in place of `python3`. The skill installer refuses to overwrite an existing Omnis directory without `--replace`; it backs up only Omnis, not unrelated skills.
+For Claude Code, use the [native /omnis setup](adapters/claude-code.md). For Grok use `--host grok --target <authorized knowledge path>` and configure actual retrieval as documented. For ChatGPT use the private Omnis plugin or portable plugin ZIP. Windows users may use `py -3` in place of `python3`. The skill installer refuses to overwrite an existing Omnis directory without `--replace`; it backs up only Omnis, not unrelated skills.
 
 ## Use
 
@@ -33,7 +33,7 @@ For Claude Code use `--host claude-code` instead; for Grok use `--host grok --ta
 - `python3 scripts/catalog.py --module rendering --query blender --curated`
 - `python3 scripts/route.py --plan "interactive engine test bench website and cinematic MP4"`
 
-Commands are text conventions or explicit local Python scripts, not native slash registrations. Route script suggests workflows, and the host agent executes the brief with actual tools.
+The Claude Code installer generates a native `/omnis` skill. In other hosts, use their supported invocation syntax. The router suggests workflows and the host agent executes the brief with its available tools.
 
 ## Documentation
 
